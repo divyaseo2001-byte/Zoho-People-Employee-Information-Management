@@ -39,3 +39,5 @@ This is a beginner-level HRIS portfolio project created using Zoho People. The p
 - Organization Structure Configuration
 - Employee Data Management
 - Zoho People Basics
+
+This project is created for learning and portfolio purposes using sample data.
